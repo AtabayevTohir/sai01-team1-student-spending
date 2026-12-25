@@ -1,0 +1,6 @@
+Raw rows: 72, columns: 21; exact duplicate responses: 0
+Unlabelled last column (filled by only 26 early respondents, no question text) dropped.
+"Approximate total amount you budgeted" column not used: many implausible entries (e.g. 1, 2, 850) and conflicts with the yes/no budget answer.
+Spending parse rules applied (cells): range "under X" -> X/2: 158; typed number: 129; range -> midpoint: 107; shorthand k/mln converted: 14; range "more than X" -> X: 10; unreadable -> blank: 8; family-provided -> 0: 3; foreign currency -> blank: 1; ambiguous range -> blank: 1; range "more" -> top bracket bound: 1
+Respondents with >=5 of 6 categories (usable spending total): 69
+Clear Yes/No shortage answers (model set): 54 (Yes 30, No 24)
