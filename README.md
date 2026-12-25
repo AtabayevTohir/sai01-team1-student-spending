@@ -26,9 +26,11 @@ These results led to **SafeWeek**, a proposed weekly budget alert with a weekly 
 data/raw/survey_raw.csv      Original Google Forms export, never modified
 code/clean.py                Stage 3: data cleaning and feature engineering
 code/analyze.py              Stage 4: EDA, tests, clustering, models, figures
+code/robustness.py           Stage 4: robustness checks on the main results
 outputs/survey_clean.csv     Cleaned dataset (72 rows x 33 variables)
 outputs/cleaning_log.txt     Every cleaning rule applied, with counts
-outputs/results.json         All numbers used in the final report
+outputs/results.json         Main numbers used in the final report
+outputs/robustness.json      Robustness-check numbers used in the final report
 outputs/clusters.csv         Spending-profile label for each respondent
 outputs/figures/             Figures 1–7 from the final report
 ```
@@ -43,9 +45,10 @@ Requires Python 3.9+.
 pip install -r requirements.txt
 python code/clean.py      # a few seconds
 python code/analyze.py    # about 2 minutes (models are cross-validated many times)
+python code/robustness.py # about 5 minutes
 ```
 
-Run both commands from the repository's top folder. Random seeds are fixed, so the results match the final report exactly.
+Run the commands in this order from the repository's top folder. Random seeds are fixed, so the results match the final report exactly.
 
 ## Methods
 

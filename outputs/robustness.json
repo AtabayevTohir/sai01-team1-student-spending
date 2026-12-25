@@ -1,0 +1,125 @@
+{
+ "holm": {
+  "First half of month \"much higher\" spending": 0.14089975033827074,
+  "Unplanned purchases often / very often": 0.2364193531958006,
+  "Tracks spending daily / weekly": 0.9997874580374982,
+  "Lives in dormitory": 0.9997874580374982,
+  "Any budget (mental or written)": 1,
+  "1st-year student": 1,
+  "Spent more than monthly money available": 1,
+  "Written / app budget": 1
+ },
+ "holm_with_trends": {
+  "Trend: unplanned purchases": 0.0146266893344974,
+  "First half of month \"much higher\" spending": 0.15851221913055458,
+  "Trend: early-month spending": 0.23723957173210028,
+  "Unplanned purchases often / very often": 0.23723957173210028,
+  "Tracks spending daily / weekly": 0.9997874580374982,
+  "Lives in dormitory": 0.9997874580374982,
+  "Any budget (mental or written)": 1,
+  "1st-year student": 1,
+  "Spent more than monthly money available": 1,
+  "Written / app budget": 1
+ },
+ "permutation": {
+  "auc": 0.7466666666666667,
+  "null_mean": 0.49007333333333325,
+  "null_95": 0.6767499999999999,
+  "p": 0.013972055888223553,
+  "n": 500
+ },
+ "bootstrap_auc": {
+  "auc": 0.7486111111111112,
+  "lo": 0.6002747252747254,
+  "hi": 0.8779421561752331
+ },
+ "three_question": {
+  "Random Forest": {
+   "accuracy": 0.7552727272727273,
+   "precision": 0.7994761904761906,
+   "recall": 0.7533333333333333,
+   "f1": 0.7652094572094573,
+   "roc_auc": 0.8403333333333332
+  },
+  "Logistic Regression": {
+   "accuracy": 0.7076363636363638,
+   "precision": 0.7892380952380954,
+   "recall": 0.6533333333333334,
+   "f1": 0.7014993894993896,
+   "roc_auc": 0.8030000000000002
+  }
+ },
+ "three_question_selected_in_fold": {
+  "accuracy": 0.6450909090909092,
+  "precision": 0.7033809523809524,
+  "recall": 0.6399999999999999,
+  "f1": 0.656024864024864,
+  "roc_auc": 0.7341666666666667
+ },
+ "picked_in_folds_of_25": {
+  "food_share": 24,
+  "unplanned_ord": 22,
+  "shopping_share": 15,
+  "first_half_ord": 9,
+  "tracking_ord": 3,
+  "dorm": 2
+ },
+ "sensitivity": {
+  "0.25": {
+   "shares": {
+    "food": 0.3369247396154584,
+    "housing": 0.16026401332836707,
+    "transport": 0.08278209554389,
+    "entertainment": 0.16273317384657188,
+    "shopping": 0.1875226764268451,
+    "education": 0.06977330123886766
+   },
+   "median_total": 1675000.0,
+   "rf_auc": 0.7506666666666668,
+   "food_heavy_n": 30,
+   "food_heavy_ran_out": 0.8095238095238095,
+   "food_heavy_clear": 21,
+   "food_heavy_p": 0.004118192785433707,
+   "ari_vs_main": 0.8831058419051356
+  },
+  "0.5": {
+   "shares": {
+    "food": 0.3192432987031122,
+    "housing": 0.1679062997740827,
+    "transport": 0.08720232667397851,
+    "entertainment": 0.1612167710173007,
+    "shopping": 0.19223989115229195,
+    "education": 0.07219141267923398
+   },
+   "median_total": 1900000.0,
+   "rf_auc": 0.7680000000000001,
+   "food_heavy_n": 31,
+   "food_heavy_ran_out": 0.8095238095238095,
+   "food_heavy_clear": 21,
+   "food_heavy_p": 0.004118192785433707,
+   "ari_vs_main": 1.0
+  },
+  "0.75": {
+   "shares": {
+    "food": 0.3089347829539695,
+    "housing": 0.17228608084738617,
+    "transport": 0.09012290418421784,
+    "entertainment": 0.16016384082874938,
+    "shopping": 0.19453568110703118,
+    "education": 0.07395671007864602
+   },
+   "median_total": 2450000.0,
+   "rf_auc": 0.767,
+   "food_heavy_n": 30,
+   "food_heavy_ran_out": 0.8095238095238095,
+   "food_heavy_clear": 21,
+   "food_heavy_p": 0.004118192785433707,
+   "ari_vs_main": 0.8240971739397162
+  }
+ },
+ "cluster_stability": {
+  "mean_ari": 0.6367274357533169,
+  "median_ari": 0.6770724623096798,
+  "n": 200
+ }
+}
